@@ -70,11 +70,12 @@ Facades are completely optional, but come in handy if you want your house fronts
 4 Corners surround a room, connecting the walls. A corner design has one solid column at the back-west and anything else expanding out from there. The blue hologram again marks the solid part just like it did with the walls.
 
 ### Towers
+![Tower](https://i.imgur.com/zHBF213.png)
 
 ### Gable Roofs 
+![Gable Roofs](https://i.imgur.com/5smh0Ls.png)
 
 ### Flat Roofs
-
 ### Flat Tower & Conical Tower Roofs
 
 
