@@ -40,7 +40,7 @@ Hitting [**G**] + [**1**] in the Edit Perspective will grant you a handy selecti
 ![Markers](https://i.imgur.com/UlrlZ82.png)
 The white rectangle will not appear in the game. It merely marks where the design will be read from. You usually place these blocks after you have created a design.   
 
-Here's a quick showcase of the design scanning workflow: (A Foundation Wall)
-https://youtu.be/_PwxiFO6yXU
+Here's a quick showcase of the design scanning workflow: (A Foundation Wall)   
+[![Video](https://img.youtube.com/vi/_PwxiFO6yXU/0.jpg)](https://www.youtube.com/watch?v=_PwxiFO6yXU)
 
 ### All Design Types
