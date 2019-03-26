@@ -2,7 +2,7 @@
 Bring up the Architect's Menu like you do when creating a new build, the default keybind is [**G**].
 Under [**M**]anage Themes, you can now enter the Theme Editor for any of your custom Themes.  
 Create a new Theme, give it a name and you'll be able to choose which types and layers you would like to support with your set of designs. If you aren't sure whether you will add components later on, you can always come back to this menu in the edit perspective.  
-<!> Note: As of TMA 0.2.0, you can create and manage created Themes in Singleplayer only.
+<**!**> Note: As of TMA 0.2.0, you can create and manage created Themes in Singleplayer only.
 
 ## Components of a Theme
 ![Theme Editor](https://i.imgur.com/gIhdURd.png)
@@ -22,6 +22,17 @@ Therefore rooms and cylinders in the Open Arcs style will not clear out walls cu
 Next to the classic rectangular rooms there are cylindrical towers, requiring their own sets of designs for every style including roofing. You do not have to provide towers, but they add amazing possibilities for users to enhance their builds.   
 I suggest you allow at least one type of roof for a shape, otherwise the top floor will be just an open room. The major technical difference between gable roofs, flat roofs and the cylindrical types will be explained in the section on Design types below.  
 
+### The Default Palette
+In the editing perspective you just now entered, hit [**G**] again to show your options, there will be a few.   
+Every Theme comes with a default palette, specifying the 16 different materials used for the designs. For yours, feel free to use the existing default palettes to record your builds. You can however create your own palette for your theme by making one in the palette editor.   
+As of now, in order to create a new palette, you have to exit the editor and make a quick build with any existing theme to get to the palette picker, but don't worry - your theme saves and will wait patiently for your return.   
+
+<**!**> Important Notes:
+* When building your walls, roofs, towers, etc.. do NOT use any other blocks than those in your default palette. When your theme is saved, it is not saved with actual blocks, but with the 16 entries a material palette can have. That's how users will be able to substitute blocks with their palette while still using your theme.   
+To make things easier for you: Use the [**G**] + [**1** to **4**] keybinds to put the available Blocks into your hotbar.
+* When choosing the Default Palette for your theme, make sure none of the entries have the same block assigned to them. While it is totally feasible for a palette to have that, it will cause ambiguity when scanning the designs. Even most of the included palettes have duplicates, the default Medieval and Modern palettes are safe, though.
+
 ### Exporting Designs
+
 
 ### All Design Types
