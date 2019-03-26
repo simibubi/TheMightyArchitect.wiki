@@ -60,6 +60,9 @@ Walls are pretty straight-forward, they cover one face of a room they can fit on
 The repetition goes on indefinitely, that means that this 3m wide Wall will, with Merged Repetition, span 3, 5, 7, 9 meters and so on.
 
 ### Facades
+Facades are basically a Wall without horizontal repetition, but with a priority:   
+For the two shorter faces of a room - the facades - the Architect will first look through all available facades for a design that fits, before it starts going through all the remaining Walls.   
+Facades are completely optional, but come in handy if you want your house fronts to look different from the walls on the side.
 
 ### Corners
 
