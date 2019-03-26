@@ -33,6 +33,10 @@ To make things easier for you: Use the [**G**] + [**1** to **4**] keybinds to pu
 * When choosing the Default Palette for your theme, make sure none of the entries have the same block assigned to them. While it is totally feasible for a palette to have that, it will cause ambiguity when scanning the designs. Even most of the included palettes have duplicates, the default Medieval and Modern palettes are safe, though.
 
 ### Exporting Designs
-
+Hitting [**G**] + [**1**] in the Edit Perspective will grant you a handy selection of gadgets for creating designs for your theme.   
+* The **Design Anchor** marks the first position of a design, right-clicking it with the Design Exporter will initiate an export
+* The **Design Layer Marker** denotes the second position, together with the anchor it creates the space that fully encloses the design to export. In addition, this marker block gets stacked up for as high as the design reaches. Within this stack of marker special traits can be assigned to the design's layers to make it suitable for more than just one vertical size.
+-> Try placing an Anchor and a Layer Marker to create a virtual rectangle with their little indicators.
+![Markers](https://i.imgur.com/UlrlZ82.png)
 
 ### All Design Types
