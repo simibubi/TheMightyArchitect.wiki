@@ -1,6 +1,7 @@
 Welcome to the TheMightyArchitect wiki! (WIP)
 
-## How it works
+## How he works
+
 
 ## User Guide
 
