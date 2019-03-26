@@ -38,5 +38,9 @@ Hitting [**G**] + [**1**] in the Edit Perspective will grant you a handy selecti
 * The **Design Layer Marker** denotes the second position, together with the anchor it creates the space that fully encloses the design to export. In addition, this marker block gets stacked up for as high as the design reaches. Within this stack of marker special traits can be assigned to the design's layers to make it suitable for more than just one vertical size.
 -> Try placing an Anchor and a Layer Marker to create a virtual rectangle with their little indicators.
 ![Markers](https://i.imgur.com/UlrlZ82.png)
+The white rectangle will not appear in the game. It merely marks where the design will be read from. You usually place these blocks after you have created a design.   
+
+Here's a quick showcase of the design scanning workflow: (A Foundation Wall)
+https://youtu.be/_PwxiFO6yXU
 
 ### All Design Types
