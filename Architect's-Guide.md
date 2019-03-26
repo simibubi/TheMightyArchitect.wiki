@@ -32,7 +32,7 @@ As of now, in order to create a new palette, you have to exit the editor and mak
 To make things easier for you: Use the [**G**] + [**1** to **4**] keybinds to put the available Blocks into your hotbar.
 * When choosing the Default Palette for your theme, make sure none of the entries have the same block assigned to them. While it is totally feasible for a palette to have that, it will cause ambiguity when scanning the designs. Even most of the included palettes have duplicates, the default Medieval and Modern palettes are safe, though.
 
-### Exporting Designs
+## Exporting Designs
 Hitting [**G**] + [**1**] in the Edit Perspective will grant you a handy selection of gadgets for creating designs for your theme.   
 * The **Design Anchor** marks the first position of a design, right-clicking it with the Design Exporter will initiate an export
 * The **Design Layer Marker** denotes the second position, together with the anchor it creates the space that fully encloses the design to export. In addition, this marker block gets stacked up for as high as the design reaches. Within this stack of marker special traits can be assigned to the design's layers to make it suitable for more than just one vertical size.
@@ -40,7 +40,32 @@ Hitting [**G**] + [**1**] in the Edit Perspective will grant you a handy selecti
 ![Markers](https://i.imgur.com/UlrlZ82.png)
 The white rectangle will not appear in the game. It merely marks where the design will be read from. You usually place these blocks after you have created a design.   
 
-Here's a quick showcase of the design scanning workflow: (A Foundation Wall)   
+### Showcase of the design scanning workflow: (A Foundation Wall)     
 [![Video](https://img.youtube.com/vi/_PwxiFO6yXU/0.jpg)](https://www.youtube.com/watch?v=_PwxiFO6yXU)
 
-### All Design Types
+Some more notes on exporting Designs:
+* Make sure every block you want as part of the saved structure is within the boundaries (white outline). Trapdoors especially like to be missed just outside of it. After you started the selection hologram you can still move the anchors again to fix the boundaries. 
+* After exporting a design, a sign will appear on top of the anchor. This is both for you and the architect to keep track of its file index. If you notice the design acting weirdly, just re-scan it with the same sign on top and it will be overwritten. Or just delete it from `./themes/<themeName>/<style>/<type>/design_<index>.json`.
+
+## All Design Types
+Due to the different nature of design types, the positioning for your design inside the selection varies a little depending on it. 
+
+### Walls
+
+### Facades
+
+### Corners
+
+### Towers
+
+### Gable Roofs 
+
+### Flat Roofs
+
+### Flat Tower & Conical Tower Roofs
+
+
+
+
+
+
