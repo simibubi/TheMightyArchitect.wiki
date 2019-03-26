@@ -19,6 +19,8 @@ Therefore rooms and cylinders in the Open Arcs style will not clear out walls cu
 * Roof designs get their own Style group. In the exporter tool they will be listed under **Roofing**.
 
 ### Shapes and Roof Types
+Next to the classic rectangular rooms there are cylindrical towers, requiring their own sets of designs for every style including roofing. You do not have to provide towers, but they add amazing possibilities for users to enhance their builds.   
+I suggest you allow at least one type of roof for a shape, otherwise the top floor will be just an open room. The major technical difference between gable roofs, flat roofs and the cylindrical types will be explained in the section on Design types below.  
 
 ### Exporting Designs
 
