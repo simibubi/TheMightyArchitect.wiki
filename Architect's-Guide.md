@@ -48,9 +48,16 @@ Some more notes on exporting Designs:
 * After exporting a design, a sign will appear on top of the anchor. This is both for you and the architect to keep track of its file index. If you notice the design acting weirdly, just re-scan it with the same sign on top and it will be overwritten. Or just delete it from `./themes/<themeName>/<style>/<type>/design_<index>.json`.
 
 ## All Design Types
-Due to the different nature of design types, the positioning for your design inside the selection varies a little depending on it. 
+Due to the different nature of design types, the positioning for your design inside the selection varies a little depending on it. Before exporting a design, always make sure the correct style and type is selected in the Design Exporter. Open it's GUI by right-clicking anywhere.
 
 ### Walls
+![Wall](https://i.imgur.com/u9ZA2fr.png)
+
+Walls are pretty straight-forward, they cover one face of a room they can fit on. By making certain layers of it repeatable or optional, you can achieve a higher coverage for each wall. On top of that, walls can have a horizontal repetition defined in the Design Exporter:
+
+![WallExpands](https://i.imgur.com/NXeaO4U.png)
+
+The repetition goes on indefinitely, that means that this 3m wide Wall will, with Merged Repetition, span 3, 5, 7, 9 meters and so on.
 
 ### Facades
 
