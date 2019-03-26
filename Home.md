@@ -1,4 +1,5 @@
-Welcome to the TheMightyArchitect Wiki!
+Welcome to the TheMightyArchitect Wiki!   
+Picture simi frantically writing this down as you're arriving. The Guide will be completed soon!
 
 ## How he works
 Here is a brief introduction to the inner workings of The Mighty Architect:  
