@@ -14,19 +14,39 @@ There are Two types of tools to be used in this phase, Drawing tools and Selecti
 ![composer gui](https://i.imgur.com/tSBoEwM.png)
 
 * Let's start with the buttons up top: Leftmost are buttons to **add and remove rooms** from the stack, similarly to the Arrow Key shortcuts when drawing them.
-* To the right of them, you can choose the **type of roof** you would like to appear on top of the stack, or whether it should stay without one (rightmost). Note that, with certain sizes of the room, gable roofs may become unavailable as they cannot cover an infinitely wide facade.
+* To the right of them, you can choose the **type of roof** you would like to appear on top of the stack, or whether it should stay without one (rightmost). Note that, with certain sizes of the room, gable roofs may become unavailable as they cannot cover an infinitely wide facade.   
+
 Now lets talk about the Type/Style section, together with the positioning fields, these will appear individually for every room in the stack. Settings applied here will mostly be carried over to the next added rooms, therefore I suggest you edit these before adding more rooms to the Stack.   
 * Themes are subdivided into several Style types. Designs from one style type will not appear in others. It would look strange if you suddenly found an open balcony facade placed where your foundation should've been! Therefore, with the **Type** field, you can scroll through the supported style types of the theme. By default, Foundation gets assigned to the lowest room, and Regular to anything on top of it. This is completely up to you though. Why not put a foundation on top instead?
 * The **Style** fields are a lot more specific, and are completely optional, unless you need some more control on the design picking.  
 The **Palette Group** (left field showing "1st") denotes whether the designs will be colored in by the Primary or the Secondary Palette. You will be picking the material palettes later on in the process, but in case you need a room or stack colored in differently from the others, you can specify "2nd" and choose the respective palettes afterwards.   
 The **Style Group** (right field showing "A") gives you some control over which faces should look alike structure wise. Picture the Architect using a random design for every single room, you can tell him to with the "U"nique group setting, but it will look very strange, the building will be a cluster of slightly different styles on each room. So, in order avoid this in general, rooms and towers in the same style group (A-D) will receive the same designs for each size that is queried. For instance, a 7x4 Wall on top of another will look the same in the same style group.
 
+Position and Size (right section of the room settings)
+* These fields should speak for themselves really, scroll on the numbers to **re-position** or **re-size** the rooms. You will notice that anything you change here (except vertical size) will carry over to rooms above. Therefore, if you want to resize an entire Stack you only have to resize the room on the very bottom of it.   
+Also note that the moving operations are pretty unrestricted, you can shift rooms into others, make them float or move them below the world. Please understand that the resulting exposed faces will not be covered with roofing or supports. If you're getting creative with the re-positioning and re-sizing within a stack (please do), you may need to fill in a few gaps in post.
+
+Draw and modify the rooms and towers as much as you please, and whenever you're happy, hit [**G**] + [**F**] to continue. You can always come back here should you want to add rooms in after.
+
 ### The Preview
+![preview](https://i.imgur.com/kvsBOR3.png)
+
+Shortly after, almost magically, your building gets decorated. A hologram of it will appear hopefully somewhere around where you drew the rooms. This hologram is not visible to other players on a server, remember that this feature of the mod is purely client-sided and does not require the mod installed on the server. You can also freely walk/fly through this visualization.    
+From here you will find plenty of options in the Architect's Menu (G). Technically you could get right to exporting it if you're happy with what it is. Find out below what options you have.
 
 ### Choosing a palette
+![palette](https://i.imgur.com/I7Ew98n.png)
+
+If you haven't known yet, these materials are not what you have to stick with!   
+From the preview, hit [**G**] + [**C**] to open the **Palette Picker**. Here you can choose your primary and secondary Palette for the building. Left-click on a swatch to assign it as primary (R-Click for 2nd), close it and you'll see the hologram updated. 
 
 ### Modifying a palette
+* Key Point for modifying a palette: Markers for the individual palette entries will appear in the world
+If you want to tweak one of the existing palettes a little (or remake one entirely), assign it to primary and hit the little [+]-Button in the "My Palettes" section. 
 
 ### Exporting your build
 
 ## What is happening?
+
+Behold: the Medieval Theme design collection:   
+![medieval designs](https://i.imgur.com/dymNzPr.png)
