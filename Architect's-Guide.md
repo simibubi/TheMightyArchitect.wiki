@@ -1,4 +1,23 @@
-## Creating the Theme
+# Index
+
+[Creating a Theme](#creating-a-theme)
+1. [Styles](#styles)
+2. [Shapes and Roof Types](#shapes-and-roof-types)
+3. [The Default Palette](#the-default-palette)
+
+[Scanning Designs](#scanning-designs)
+1. [Videos](#videos)
+2. [Layer Markers](#layer-markers)
+3. [All Design Types](#all-design-types)
+4. [Walls](#walls)
+5. [Facades](#facades)
+6. [Corners](#corners)
+7. [Towers](#towers)
+8. [Gable Roofs](#gable-roofs)
+9. [Flat Roofs](#flat-roofs)
+10. [Conical and Flat Tower Roofs](#flat-tower--conical-tower-roofs)
+
+## Creating a Theme
 Bring up the Architect's Menu like you do when creating a new build, the default keybind is [**G**].
 Under [**M**]anage Themes, you can now enter the Theme Editor for any of your custom Themes.  
 Create a new Theme, give it a name and you'll be able to choose which types and layers you would like to support with your set of designs. If you aren't sure whether you will add components later on, you can always come back to this menu in the edit perspective.  
@@ -32,7 +51,7 @@ As of now, in order to create a new palette, you have to exit the editor and mak
 To make things easier for you: Use the [**G**] + [**1** to **4**] keybinds to put the available Blocks into your hotbar.
 * When choosing the Default Palette for your theme, make sure none of the entries have the same block assigned to them. While it is totally feasible for a palette to have that, it will cause ambiguity when scanning the designs. Even most of the included palettes have duplicates, the default Medieval and Modern palettes are safe, though.
 
-## Exporting Designs
+## Scanning Designs
 Hitting [**G**] + [**1**] in the Edit Perspective will grant you a handy selection of gadgets for creating designs for your theme.   
 * The **Design Anchor** marks the first position of a design, right-clicking it with the Design Exporter will initiate an export
 * The **Design Layer Marker** denotes the second position, together with the anchor it creates the space that fully encloses the design to export. In addition, this marker block gets stacked up for as high as the design reaches. Within this stack of marker special traits can be assigned to the design's layers to make it suitable for more than just one vertical size.
@@ -40,14 +59,36 @@ Hitting [**G**] + [**1**] in the Edit Perspective will grant you a handy selecti
 ![Markers](https://i.imgur.com/UlrlZ82.png)
 The white rectangle will not appear in the game. It merely marks where the design will be read from. You usually place these blocks after you have created a design.   
 
-### Showcase of the design scanning workflow: (A Foundation Wall)     
+### Videos 
 Click on this image to see a short video on the exporter:
 
 [![Video](https://img.youtube.com/vi/_PwxiFO6yXU/0.jpg)](https://www.youtube.com/watch?v=_PwxiFO6yXU)
 
+Click on this image to see a quick scan for each Type:
+
+[Coming]
+
 Some more notes on exporting Designs:
 * Make sure every block you want as part of the saved structure is within the boundaries (white outline). Trapdoors especially like to be missed just outside of it. After you started the selection hologram you can still move the anchors again to fix the boundaries. 
 * After exporting a design, a sign will appear on top of the anchor. This is both for you and the architect to keep track of its file index. If you notice the design acting weirdly, just re-scan it with the same sign on top and it will be overwritten. Or just delete it from `./themes/<themeName>/<style>/<type>/design_<index>.json`.
+
+## Layer Markers 
+![layer markers](https://i.imgur.com/cshPwMN.png)
+
+Configuring special traits to horizontal slices of your designs can become very powerful for the types that have to fit a certain height (Walls, Facades, Corners and Towers).   
+As you see in the Image, setting the markers to **Optional** and **Clone** layers results in a design that becomes more flexible.   
+* Configure the Layer traits by right-clicking the side of the respective **Layer Marker Block**.
+* The more flexibility you give to one design, the less designs you will need overall. Instead you can focus on introducing more variety and therefore making your theme interesting.
+
+These are the currently available Layer Traits:
+* **Standard [ ]**: This Layer will always appear.
+* **Clone Once [+1]**: This Layer appears twice if a taller design than the original is searched for.
+* **Clone Thrice [+3]**: This Layer appears up to four times in case a taller size is searched for.
+* **Optional [?]**: This Layer will be left out if a smaller height is searched for.
+
+You might have noticed the special blue Layer Traits, these define vertical positioning aspects, and can only be used at the top or bottom of the layers respectively:
+* **Merge Above [^]**: This layer does not add to the actual height of the design and will be merged/overwritten by the next design on top of it. This is especially useful for decoration that exceeds the height of a wall or tower, as seen in the example above. 
+* **Merge Below [v]**: This layer does not add to the actual height of the design and will merge/overwrite whatever layer was below it. Useful for roofs that want to merge into the floor below them a little bit. Also useful for walls that require some kind of support structure in the floor below.
 
 ## All Design Types
 Due to the different nature of design types, the positioning for your design inside the selection varies a little depending on it. Before exporting a design, always make sure the correct style and type is selected in the Design Exporter. Open it's GUI by right-clicking anywhere.
