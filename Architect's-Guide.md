@@ -17,6 +17,8 @@
 9. [Flat Roofs](#flat-roofs)
 10. [Conical and Flat Tower Roofs](#flat-tower--conical-tower-roofs)
 
+[Sharing your theme](#sharing-your-theme)
+
 [More Tips for the Mighty Designer](#more-tips)
 
 ## Creating a Theme
@@ -145,8 +147,20 @@ Between **Flat Tower Roofs** and the **Conical Tower Roofs** exists absolutely n
 * Similarly to the Towers, you specify the effective radius of the Tower this roof will be sitting on in the **Design Exporter** Gui. Make sure the roof is inside the selection and the blue squares represent the correct radius. 
 * If the Conical Roof becomes large enough to fit a room inside it, don't forget to fill it with **Clearing Blocks**. (Red Stained Glass)
 
-## More Tips
+## Sharing your Theme
+If you feel confident about your theme, have run various tests, checked that the Validator is happy, then it is time! Themes were obviously not made to be used for yourself alone, you can share your theme with others in many ways.
+All the files relevant can be found in your instance Directory under `/themes`.
+* Simply archiving your **Theme Folder** as .zip or in other formats will allow you to share an editable source of your theme, your mates can unzip it and make it even better!
+* In the **Architect's Menu** you will find the option to Export your theme. This will turn it into a single file others can drop into their themes folder in order to compose builds with your themes, but not edit the theme. The **JSON** format allows you to share the entire theme in plain-text on platforms such as gist, pastebin, and more!
+* The **Compressed Theme File** is preferred if you need something compact. It will however be saved as a binary and not in text form.
 
+## More Tips
+* You might've already spotted all the other options on the Architect's Menu, namely the **Theme Validator** bound to [**V**]. This tool looks through all of your created designs and notifies you of any sizes you have missed, resulting in either a plain fallback design or even a completely missing part of the building!
+* Having run the Validator you might have noticed that you even have to create designs for heights like 1m. 1 meter high? What kind of room is that? Well.. Be creative, for instance: Create designs with small heights as little trim layers for a building. The users now have even more details to play with. Open Arcs Style Designs with height one could be railings for a balcony, perhaps. And thin foundation layers aren't actually that uncommon!
+* Use the **Staff of Symmetry**, it saves you time once you figure it out.
+* Inside the topmost layer of a tower, you can use the **Flooring Blocks** to create a similar floor to those that are hard-coded into the Rectangular interior. And don't forget the **Clearing Blocks**! =)
+* Try to use the Creative Menu as little as possible, when creating designs. The [**G**] + [**1** to **4**] has you fully covered with everything you'll ever need, and makes sure that no unwanted blocks sneak into your scanner.
+* Beware of **Double Slabs**! While rotation and vertical alignment is stored in the designs for anything in your palette that uses it (Slabs, Stairs, Trapdoors), a double slab will be marked as unknown. When building roofs make sure to always use full blocks of your palette and slabs only when they truly are slabs.
 
 
 
