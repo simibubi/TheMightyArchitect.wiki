@@ -41,6 +41,8 @@ Hitting [**G**] + [**1**] in the Edit Perspective will grant you a handy selecti
 The white rectangle will not appear in the game. It merely marks where the design will be read from. You usually place these blocks after you have created a design.   
 
 ### Showcase of the design scanning workflow: (A Foundation Wall)     
+Click on this image to see a short video on the exporter:
+
 [![Video](https://img.youtube.com/vi/_PwxiFO6yXU/0.jpg)](https://www.youtube.com/watch?v=_PwxiFO6yXU)
 
 Some more notes on exporting Designs:
