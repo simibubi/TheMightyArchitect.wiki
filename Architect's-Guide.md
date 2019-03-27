@@ -73,11 +73,20 @@ Facades are completely optional, but come in handy if you want your house fronts
 
 ### Towers
 ![Tower](https://i.imgur.com/zHBF213.png)
-Working on it!
+
+Towers are designs that completely surround a **cylindrical room** with a certain Radius. That means, any tower design can only be chosen for one horizontal size in the composer. For the cylinder tool, users will only be able to draw towers with a radius between your smallest and largest tower design exported in the theme. The radius of a towers' walls is not directly related to its overall scanned area, as decorations might come off of it.    
+Therefore, for any tower exporter, you choose the correct wall **Radius** in the **Design Exporter** Gui. Once again, the blue area will mark the effective size of this room, used by the Architect to find a fitting design.
+
+* **Important Note** for Towers: As opposed to the interior of a rectangular room, the Architect cannot determine what all belongs to the inside area of these designs. If you want your tower to be cleared on the inside (no other walls overwriting it), you can use the **Clearing Material** (Red Stained Glass Blocks). Especially helpful here is the **Filler Wand**, as it fills up surrounded areas with exactly that material. Simply right-click inside the finished cylinder to fill it up.
+* Also extremely useful for tower designs is the **Staff of Symmetry** in **Octagonal Mode**. Try it out, it will save you a great amount of time designing all these different towers and tower roofs.
 
 ### Gable Roofs 
 ![Gable Roofs](https://i.imgur.com/5smh0Ls.png)
-Working on it!
+
+Gable roof designs contain the front facade and 2m of roof behind it. Once scanned the Architect will align the roof facade with the facades (shorter faces of the room) below and repeat the blocks in the hindmost positions for half of the length of the room. The same happens on the opposite side of the room, therefore forming a complete gable roof with facades on either end. In order to ensure the facades lining up, make sure to put it exactly 2m south of where the design starts. You can add as much of an overhang as you wish, but the positioning of the solid wall at the front has to be exact.
+* Make sure the front wall of the design is just inside of the blue area, marking the room size below. As mentioned, that is **2m south** of the anchor. (See Image above)
+* Just like the tower radius, you want to choose the correct width assigned to this roof, as it is not related to the overall width of the design. The parameter **Roof Span** in the **Design Exporter** should be exactly the width that this roof should sit on.
+* And again, the interior behind the facade and under the roof is to be filled with **Clearing Blocks**: intersecting roofs will look a lot cleaner and not actually cut into each other on the inside. You can make use of the **Filler Wand** once again.
 
 ### Flat Roofs
 Working on it!
