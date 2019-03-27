@@ -3,7 +3,7 @@ Find out how to use the Mod and how to make your own content with it.
 
 ## User Guide
 Here is a brief introduction to the building process and a little extra about the inner workings of The Mighty Architect:  
--> [User Guide](https://github.com/simibubi/TheMightyArchitect/wiki/How-he-works).
+-> [User Guide](https://github.com/simibubi/TheMightyArchitect/wiki/User-Guide).
 
 ## Architect's Guide
 Here you can find a walk-through of all the steps to your very own mighty Theme:  
