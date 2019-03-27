@@ -1,8 +1,8 @@
 Welcome to the TheMightyArchitect Wiki!   
 Picture simi frantically writing this down as you're arriving. The Guide will be completed soon!
 
-## How he works
-Here is a brief introduction to the inner workings of The Mighty Architect:  
+## User Guide
+Here is a brief introduction to the building process and a little extra about the inner workings of The Mighty Architect:  
 -> [How he works](https://github.com/simibubi/TheMightyArchitect/wiki/How-he-works).
 
 ## Architect's Guide
