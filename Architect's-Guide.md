@@ -75,7 +75,7 @@ Facades are completely optional, but come in handy if you want your house fronts
 ![Tower](https://i.imgur.com/zHBF213.png)
 
 Towers are designs that completely surround a **cylindrical room** with a certain Radius. That means, any tower design can only be chosen for one horizontal size in the composer. For the cylinder tool, users will only be able to draw towers with a radius between your smallest and largest tower design exported in the theme. The radius of a towers' walls is not directly related to its overall scanned area, as decorations might come off of it.    
-Therefore, for any tower exporter, you choose the correct wall **Radius** in the **Design Exporter** Gui. Once again, the blue area will mark the effective size of this room, used by the Architect to find a fitting design.
+Therefore, for any tower exporter, you choose the correct wall **Radius** in the **Design Exporter** Gui. Once again, the blue squares will mark the effective size of this tower, used by the Architect to find a fitting design.
 
 * **Important Note** for Towers: As opposed to the interior of a rectangular room, the Architect cannot determine what all belongs to the inside area of these designs. If you want your tower to be cleared on the inside (no other walls overwriting it), you can use the **Clearing Material** (Red Stained Glass Blocks). Especially helpful here is the **Filler Wand**, as it fills up surrounded areas with exactly that material. Simply right-click inside the finished cylinder to fill it up.
 * Also extremely useful for tower designs is the **Staff of Symmetry** in **Octagonal Mode**. Try it out, it will save you a great amount of time designing all these different towers and tower roofs.
@@ -89,11 +89,18 @@ Gable roof designs contain the front facade and 2m of roof behind it. Once scann
 * And again, the interior behind the facade and under the roof is to be filled with **Clearing Blocks**: intersecting roofs will look a lot cleaner and not actually cut into each other on the inside. You can make use of the **Filler Wand** once again.
 
 ### Flat Roofs
-Working on it!
+![flat roof](https://i.imgur.com/vPUrRHv.png)
+
+Flat roofs, as opposed to gables, can span any room above their size. They are flexible not only in one axis, but in both z and x. They therefore serve as a powerful fallback for covering every space users could imagine needing. Select it just like gables under **Roofing** and build one corner of it, which will be mirrored to every corner and dragged over the remaining space. 
+* The corner facing the room should be in the **back-east** (Corner designs were aligned back-west). You can see it in the Image aswell.
+* The parameter for **Flat Roof**s in the **Design Exporter** denotes the **Margin** or the **Overhang** of the roof design. Basically how far out the roof reaches beyond the actual walls below. Mind the blue squares again.
 
 ### Flat Tower & Conical Tower Roofs
-Working on it!
+![conical roof](https://i.imgur.com/DkzsRwu.png)
 
+Between **Flat Tower Roofs** and the **Conical Tower Roofs** exists absolutely no technical difference. The only reason they are apart is for the user and you to make a choice between them. Sometimes a flat roof fits better - say for an intermediate roof on top of a Tower in the **Open Arcs** style.
+* Similarly to the Towers, you specify the effective radius of the Tower this roof will be sitting on in the **Design Exporter** Gui. Make sure the roof is inside the selection and the blue squares represent the correct radius. 
+* If the Conical Roof becomes large enough to fit a room inside it, don't forget to fill it with **Clearing Blocks**. (Red Stained Glass)
 
 
 
