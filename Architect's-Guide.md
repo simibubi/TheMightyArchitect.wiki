@@ -17,6 +17,8 @@
 9. [Flat Roofs](#flat-roofs)
 10. [Conical and Flat Tower Roofs](#flat-tower--conical-tower-roofs)
 
+[More Tips for the Mighty Designer](#more-tips)
+
 ## Creating a Theme
 Bring up the Architect's Menu like you do when creating a new build, the default keybind is [**G**].
 Under [**M**]anage Themes, you can now enter the Theme Editor for any of your custom Themes.  
@@ -142,6 +144,9 @@ Flat roofs, as opposed to gables, can span any room above their size. They are f
 Between **Flat Tower Roofs** and the **Conical Tower Roofs** exists absolutely no technical difference. The only reason they are apart is for the user and you to make a choice between them. Sometimes a flat roof fits better - say for an intermediate roof on top of a Tower in the **Open Arcs** style.
 * Similarly to the Towers, you specify the effective radius of the Tower this roof will be sitting on in the **Design Exporter** Gui. Make sure the roof is inside the selection and the blue squares represent the correct radius. 
 * If the Conical Roof becomes large enough to fit a room inside it, don't forget to fill it with **Clearing Blocks**. (Red Stained Glass)
+
+## More Tips
+
 
 
 
