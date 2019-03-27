@@ -41,8 +41,10 @@ If you haven't known yet, these materials are not what you have to stick with!
 From the preview, hit [**G**] + [**C**] to open the **Palette Picker**. Here you can choose your primary and secondary Palette for the building. Left-click on a swatch to assign it as primary (R-Click for 2nd), close it and you'll see the hologram updated. 
 
 ### Modifying a palette
-* Key Point for modifying a palette: Markers for the individual palette entries will appear in the world
-If you want to tweak one of the existing palettes a little (or remake one entirely), assign it to primary and hit the little [+]-Button in the "My Palettes" section. 
+* Key Point for modifying a palette: Markers for the individual palette entries will appear on the highest block at your position in the world. I suggest you prepare a 9x9 area to stand in beforehand.
+
+If you want to tweak one of the existing palettes a little (or remake one entirely), assign it to primary and hit the little [+]-Button in the "My Palettes" section. More ghost blocks will appear on the ground below you, showing what blocks are currently assigned to the various palette entries. Hover over them to get a description of whereabouts it generally appears in a building.   
+Now you can just go ahead and place your favourite blocks into these spaces to modify the palette. The hologram will update with every block you change. You can Save or Discard the progress in the Architect's Menu. If you save it, your new palette will be assigned automatically, and will appear in the picker GUI for any of your future builds, unless you delete it from the file system. Once you're done here you will re-renter the Preview Mode.
 
 ### Exporting your build
 
