@@ -1,5 +1,5 @@
 Welcome to the TheMightyArchitect Wiki!   
-Lots of progress has been made on here, the Architect's guide will be finished soon, aswell.
+Find out how to use the Mod and how to make your own content with it.
 
 ## User Guide
 Here is a brief introduction to the building process and a little extra about the inner workings of The Mighty Architect:  
