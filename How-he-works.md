@@ -59,6 +59,8 @@ Thanks for your interest, I'll be happy to see your creations!~
 ## What is happening?
 
 A little bonus on the inner workings was promised, here you go:   
-Behold: the Medieval Theme design collection:   
+Behold! the Medieval Theme design collection:   
 
 ![medieval designs](https://i.imgur.com/dymNzPr.png)
+
+In the Architect's Guide you can read up on how to make your own Theme for the Architect, it's not as difficult as it might seem!
