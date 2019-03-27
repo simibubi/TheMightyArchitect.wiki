@@ -48,7 +48,17 @@ Now you can just go ahead and place your favourite blocks into these spaces to m
 
 ### Exporting your build
 
+All done? Then it's time to make this vision reality. Here's what you can do:
+* In Singleplayer, you can always just **Print** your structure into the world. This will place it exactly where it is in a matter of ticks. This is also handy if you would like to add a few finishing touches yourself, before turning it into a schematic with other Tools.
+* As of TMA 0.2.1, Operators on a Server can also print the structure, using a massive chain of `/setblock` commands as a backbone. This may take a few seconds depending on how ridiculously oversized your structure may be. =)
+* Otherwise you can always export your structure to the classic Minecraft .nbt format to be used with Schematica, for instance. Note that Vanilla Structure Blocks can only import structures with dimensions somewhere below 30x30x30m, any other structure importer should work just fine with the Architect's files. Enjoy!
+
+That's it! This should be all the knowledge required to make awesome things together with The Mighty Architect!    
+Thanks for your interest, I'll be happy to see your creations!~
+
 ## What is happening?
 
+A little bonus on the inner workings was promised, here you go:   
 Behold: the Medieval Theme design collection:   
+
 ![medieval designs](https://i.imgur.com/dymNzPr.png)
