@@ -1,5 +1,5 @@
 Welcome to the TheMightyArchitect Wiki!   
-Picture simi frantically writing this down as you're arriving. The Guide will be completed soon!
+Lots of progress has been made on here, the Architect's guide will be finished soon, aswell.
 
 ## User Guide
 Here is a brief introduction to the building process and a little extra about the inner workings of The Mighty Architect:  
