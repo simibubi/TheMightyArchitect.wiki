@@ -66,7 +66,7 @@ Click on this image to see a short video on the exporter:
 
 Click on this image to see a quick scan for each Type:
 
-[Coming]
+[![Video](https://img.youtube.com/vi/m1osSCOWs-s/0.jpg)](https://www.youtube.com/watch?v=m1osSCOWs-s)
 
 Some more notes on exporting Designs:
 * Make sure every block you want as part of the saved structure is within the boundaries (white outline). Trapdoors especially like to be missed just outside of it. After you started the selection hologram you can still move the anchors again to fix the boundaries. 
