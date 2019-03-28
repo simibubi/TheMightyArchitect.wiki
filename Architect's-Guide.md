@@ -58,9 +58,11 @@ To make things easier for you: Use the [**G**] + [**1** to **4**] keybinds to pu
 ## Scanning Designs
 Hitting [**G**] + [**1**] in the Edit Perspective will grant you a handy selection of gadgets for creating designs for your theme.   
 * The **Design Anchor** marks the first position of a design, right-clicking it with the Design Exporter will initiate an export
-* The **Design Layer Marker** denotes the second position, together with the anchor it creates the space that fully encloses the design to export. In addition, this marker block gets stacked up for as high as the design reaches. Within this stack of marker special traits can be assigned to the design's layers to make it suitable for more than just one vertical size.
+* The **Design Layer Marker** denotes the second position, together with the anchor it creates the space that fully encloses the design to export. In addition, this marker block gets stacked up for as high as the design reaches. Within this stack of marker blocks, special traits can be assigned to the design's layers to make it suitable for more than just one vertical size.
 -> Try placing an Anchor and a Layer Marker to create a virtual rectangle with their little indicators.
+
 ![Markers](https://i.imgur.com/UlrlZ82.png)
+
 The white rectangle will not appear in the game. It merely marks where the design will be read from. You usually place these blocks after you have created a design.   
 
 ### Videos 
