@@ -13,7 +13,7 @@ There are Two types of tools to be used in this phase, Drawing tools and Selecti
 
 ![composer gui](https://i.imgur.com/tSBoEwM.png)
 
-* Let's start with the buttons up top: Leftmost are buttons to **add and remove rooms** from the stack, similarly to the Arrow Key shortcuts when drawing them.
+* Let's start with the buttons up top: Leftmost are buttons to **add and remove rooms** from the stack, similarly to the Mouse wheel shortcut after drawing them.
 * To the right of them, you can choose the **type of roof** you would like to appear on top of the stack, or whether it should stay without one (rightmost). Note that, with certain sizes of the room, gable roofs may become unavailable as they cannot cover an infinitely wide facade.   
 
 Now lets talk about the Type/Style section, together with the positioning fields, these will appear individually for every room in the stack. Settings applied here will mostly be carried over to the next added rooms, therefore I suggest you edit these before adding more rooms to the Stack.   
