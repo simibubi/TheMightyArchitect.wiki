@@ -56,6 +56,13 @@ All done? Then it's time to make this vision reality. Here's what you can do:
 That's it! This should be all the knowledge required to make awesome things together with The Mighty Architect!    
 Thanks for your interest, I'll be happy to see your creations!~
 
+## Pro tips for the mighty ones
+* When drawing rooms in the composer, it usually yields better results whenever one intersects rooms rather than putting them next to each other. A cross shape of two perpendicular longer rooms for example works out pretty well!
+Don't worry about the walls intersecting, they will be cleared out by the interior, so there shouldn't be any facades on the inside of your build.
+* Making layers only one meter high in the composer can sometimes call for special behavior: In the medieval and modern theme it creates a nice trim breaking up the floors a little, while the Town House theme creates a full balcony around whatever layer comes next!
+* Creating a one meter high open arcs layer in the Medieval theme creates a loop of railings, which can be quite nice to top off a stack of rooms with. Don't forget to disable the roof for that stack!
+* When creating a new palette you can still re-roll the designs of the previewed build. This can be handy to make sure the palette look nice in different arrangements.
+
 ## What is happening?
 
 A little bonus on the inner workings was promised, here you go:   
