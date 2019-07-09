@@ -7,6 +7,6 @@ Here is a brief introduction to the building process and a little extra about th
 
 ## Architect's Guide
 Here you can find a walk-through of all the steps to your very own mighty Theme:  
--> [Architect's Guide](https://github.com/simibubi/TheMightyArchitect/wiki/Architect's-Guide)
+-> [Architect's Guide](https://github.com/simibubi/TheMightyArchitect/wiki/Architects-Guide)
 
 Thanks for swinging by!
