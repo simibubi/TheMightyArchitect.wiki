@@ -1,4 +1,12 @@
 ## User Guide for TMA 0.4+
+Content:
+1. [Compose Phase](#the-composer)
+2. [Preview Phase](#the-preview)
+3. [Choosing a Palette](#choosing-a-palette)
+4. [Modifying a Palette](#modifying-a-palette)
+5. [Exporting Builds](#exporting-your-build)
+6. [Pro tips](#pro-tips-for-the-mighty-ones)
+
 TMA 0.4 added and improved composer tools to a new level!
 Here's all you need to know to make amazing builds with any existing theme out there.   
 * To begin the process, hit the Keybind for bringing up the **Architect's Menu**, this is set to [**G**] by default.
