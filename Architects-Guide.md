@@ -1,4 +1,5 @@
 # Index
+Disclaimer: The Symmetry Wand moved to another mod called 'Create'. Theme creation in 1.14.3 has not been thoroughly tested.
 
 [Creating a Theme](#creating-a-theme)
 1. [Styles](#styles)
