@@ -18,7 +18,7 @@ Blueprint vision enabled! In this phase you will be drawing shapes to specify ro
 There are several types of tools to be used in this phase, Drawing tools and other Manipulation tools, switch between them holding **[ALT]** and scrolling with the **Mouse Wheel**.
 Certain tools have two different Modes, which will show up next to the cursor. Modes usually govern the tools selection behavior. The Mode on top is active by default, the Mode below is active while **[CTRL]** is held down. The controls will take some getting used to, you'll be scrolling and holding buttons, but after a few cycles a learning curve is guaranteed!
 Here's a quick description for all tools in compose mode: _(with 'Stacks' referring to a set of rooms on top of each other)_
-* **+ Cuboid** allows you to start a new stack of rooms. By clicking on the ground twice in different locations, you mark a rectangle to be built upon. This rectangle may have size limitations depending on what types of roof are supported in the theme you are using. After drawing a room you can use **[CTRL]+Scroll** to give it some more floors above, or to remove the room again.
+* **+ Cuboid** allows you to start a new stack of rooms. By clicking on the ground twice in different locations, you mark a rectangle to be built upon. This rectangle may have size limitations depending on what types of roof are supported in the theme you are using. After drawing a room you can use **Scroll** to give it some more floors above, or to remove the room again.
   * **3-Grid** is the regular old mode, where the rooms are only locked into having an uneven wall length.
   * **5-Grid** is an even stricter grid that ensures more variety in available wall designs. 3-Grid rooms will only be able to use 5-wide wall segments half of the time, hence this grid exists.
 * **+ Cylinder**, similarly to the room tool, creates new parts of the building. These are special in their appearance though, as they will use the themes Tower Designs, a completely separate set of walls and roofs that are cylindrical. Note that not every Theme supports towers, in that case the tool will not appear in the composer.
@@ -77,7 +77,7 @@ Thanks for your interest, I'll be happy to see your creations!~
 ## Pro tips for the mighty ones
 ![protips](https://i.imgur.com/NjEGX9W.png)
 
-* Make sure that most the floors of neighboring Stacks **line up vertically**. If two stacks with different floor levels collide, you will have a hard time cleaning up the flooring that generated. 
+* Make sure that most the floors of neighboring Stacks **line up horizontally**. If two stacks with different floor levels collide, you will have a hard time cleaning up the flooring that generated. 
 * After adding a new Room with the Cuboid or Cylinder Tool, use Ctrl+Scroll to immediately adjust the amount of floors on top of it.
 * Returning from the preview phase into the room composer does not make you lose the design choices! Rooms that didn't change much will hold on to their style.
 * Use the secondary palette to bring a few accents into your building, it's enough to just swap out a few blocks from the original and applying that to some walls to achieve more variety.
